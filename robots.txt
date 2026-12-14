@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://globe-ent.com/sitemap.xml

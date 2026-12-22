@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Chargeback Evidence Assistant — globe Entertainment</title>
+<link rel="canonical" href="https://globe-ent.com/chargeback/privacy/">
+<style>
+:root { --ink:#1c1c1e; --mut:#5c5c60; --line:#d9d9dc; --accent:#34558b; }
+* { box-sizing:border-box; }
+body { font-family:-apple-system,"Segoe UI",Roboto,"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif; line-height:1.7; color:var(--ink); margin:0; }
+.wrap { max-width:760px; margin:0 auto; padding:40px 16px 64px; }
+.wordmark { font-size:20px; font-weight:700; letter-spacing:.02em; margin:0 0 24px; }
+.wordmark a { color:var(--ink); text-decoration:none; }
+h1 { font-size:26px; line-height:1.4; margin:0 0 16px; }
+h2 { font-size:19px; margin:32px 0 8px; }
+p { margin:0 0 12px; }
+ul { margin:0 0 12px; padding-left:22px; }
+li { margin-bottom:6px; }
+code { background:#f2f2f4; padding:1px 5px; border-radius:4px; font-size:.92em; }
+a { color:var(--accent); }
+footer { margin-top:48px; padding-top:16px; border-top:1px solid var(--line); font-size:14px; color:var(--mut); }
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="wordmark"><a href="https://globe-ent.com/">globe Entertainment</a></p>
+<h1>Privacy Policy — Chargeback Evidence Assistant</h1>
+<p><strong>Operator:</strong> globe Entertainment <strong>Contact:</strong> <a href="mailto:chargeback@globe-ent.com">chargeback@globe-ent.com</a> <strong>Last updated:</strong> [DATE OF PUBLICATION]</p>
+<p>This policy explains what data the Stripe app <strong>Chargeback Evidence Assistant</strong> (the &quot;App&quot;) accesses, why, how it is stored, and the rights of the Stripe account holders who install it (the &quot;Seller&quot;, &quot;you&quot;).</p>
+<h2>1. Who we are</h2>
+<p>The App is developed and operated by <strong>globe Entertainment</strong>. We can be reached at <a href="mailto:chargeback@globe-ent.com">chargeback@globe-ent.com</a>.</p>
+<h2>2. What the App does</h2>
+<p>The App monitors a Seller&#x27;s Stripe account for new payment disputes (chargebacks). When a dispute arrives, the App collects the evidence already recorded in the Seller&#x27;s own Stripe account, assembles an evidence package (PDF), and saves it to the dispute <strong>as a draft</strong>. The App never submits evidence to Stripe or to a bank without the Seller&#x27;s explicit confirmation, and it never creates or alters evidence — packages are built only from real records in the Seller&#x27;s account.</p>
+<h2>3. Data we access</h2>
+<p>The App accesses only the data needed to prepare dispute evidence:</p>
+<ul><li><strong>Disputes</strong> — the dispute record itself, including its reason category, amount, status, and response deadline (read; write access is used only to save assembled evidence as a draft).</li><li><strong>Charges linked to a dispute</strong> — the payment record for the disputed transaction, including AVS/CVC check results and billing details recorded by Stripe.</li><li><strong>Customers linked to a dispute</strong> — customer details recorded in the Seller&#x27;s Stripe account, such as name, email address, and billing information, where they form part of the evidence.</li><li><strong>Files</strong> — the App uploads the assembled evidence package (PDF) to the dispute it belongs to.</li><li><strong>Install and webhook events</strong> — the fact that the App was installed or uninstalled, the account ID of the installing account, and the permissions granted, so the App can react to installs and new disputes.</li></ul>
+<p>The App does <strong>not</strong> access transactions, customers, or other records that are not linked to a dispute being handled.</p>
+<h2>4. Customer personal data</h2>
+<p>Evidence packages may contain personal data of the Seller&#x27;s customers (for example, names, email addresses, and purchase IP addresses) because that data is part of the payment record held in the Seller&#x27;s Stripe account. This data is handled <strong>only inside evidence packages</strong>, for the sole purpose of preparing dispute evidence. It is never used for marketing, profiling, or any other purpose.</p>
+<h2>5. Purposes of processing</h2>
+<p>We process the data described above only to:</p>
+<ul><li>detect new disputes and their deadlines,</li><li>assemble evidence packages from the Seller&#x27;s own records,</li><li>save those packages to the corresponding disputes as drafts, and</li><li>record installs and uninstalls so the service operates correctly.</li></ul>
+<h2>6. Storage and retention</h2>
+<ul><li>Data processed by the App is handled on <strong>Cloudflare Workers</strong> and stored, where storage is necessary, in <strong>Cloudflare KV</strong>, used solely to operate the App (for example, the install ledger).</li><li>Everything we store about a Seller&#x27;s account is <strong>deleted within 30 days</strong> after the pilot or service period ends, or after the Seller uninstalls the App, whichever comes first.</li><li>After deletion, we retain only <strong>anonymized aggregate counts</strong> — dispute reason category, outcome, and number of cases — which cannot identify any Seller, store, or customer.</li><li><strong>Individual results are never published.</strong> Any public reporting is aggregated so that no store or individual can be identified, unless the Seller agrees separately in advance.</li></ul>
+<h2>7. Sharing with third parties</h2>
+<p>We do <strong>not</strong> sell personal data, and we do <strong>not</strong> share data accessed through the App with third parties, except:</p>
+<ul><li><strong>Stripe</strong>, where data is written back to the Seller&#x27;s own dispute (the evidence draft), and</li><li><strong>Cloudflare</strong>, which provides the infrastructure the App runs on, as described in Section 6.</li></ul>
+<p>We do not disclose data to any other party unless required by law.</p>
+<h2>8. Uninstalling</h2>
+<p>A Seller may uninstall the App at any time from the Stripe Dashboard (Settings → Installed Apps). Uninstalling stops all access immediately. Stored data is then deleted in accordance with Section 6.</p>
+<h2>9. Your rights</h2>
+<p>A Seller may at any time request:</p>
+<ul><li>confirmation of what data we hold about their account,</li><li>correction of inaccurate data, or</li><li><strong>deletion of their data</strong> before the retention period in Section 6 expires.</li></ul>
+<p>Requests are accepted by email at <strong><a href="mailto:chargeback@globe-ent.com">chargeback@globe-ent.com</a></strong>. We respond within 1 business day.</p>
+<p>Customers of a Seller who have questions about their personal data in a dispute record should contact the Seller (the Stripe account holder) in the first instance, as the underlying records are held in the Seller&#x27;s Stripe account.</p>
+<h2>10. Security</h2>
+<p>Access to data is limited to the permissions the Seller grants on Stripe&#x27;s install screen. If evidence available for a dispute is too thin, the App reports that to the Seller instead of submitting anything.</p>
+<h2>11. Changes to this policy</h2>
+<p>If this policy changes, the updated version will be published at this URL with a revised &quot;Last updated&quot; date before the change takes effect.</p>
+<h2>12. Contact</h2>
+<p>Questions about this policy or about how the App handles data: <strong><a href="mailto:chargeback@globe-ent.com">chargeback@globe-ent.com</a></strong></p>
+<footer><p>globe Entertainment — Chargeback Evidence Assistant</p></footer>
+</div>
+</body>
+</html>
